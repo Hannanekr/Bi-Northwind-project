@@ -1,0 +1,93 @@
+sk_client,bk_customer_id,company_name,city,country,region
+1,NAN,,Seattle,,
+2,ALFKI,Alfreds Futterkiste,Berlin,Germany,
+3,ANATR,Ana Trujillo Emparedados y helados,México D.F.,Mexico,
+4,ANTON,Antonio Moreno Taquería,México D.F.,Mexico,
+5,AROUT,Around the Horn,London,UK,
+6,BERGS,Berglunds snabbköp,Luleå,Sweden,
+7,BLAUS,Blauer See Delikatessen,Mannheim,Germany,
+8,BLONP,Blondesddsl père et fils,Strasbourg,France,
+9,BOLID,Bólido Comidas preparadas,Madrid,Spain,
+10,BONAP,Bon app',Marseille,France,
+11,BOTTM,Bottom-Dollar Markets,Tsawassen,Canada,BC
+12,BSBEV,B's Beverages,London,UK,
+13,CACTU,Cactus Comidas para llevar,Buenos Aires,Argentina,
+14,CENTC,Centro comercial Moctezuma,México D.F.,Mexico,
+15,CHOPS,Chop-suey Chinese,Bern,Switzerland,
+16,COMMI,Comércio Mineiro,Sao Paulo,Brazil,SP
+17,CONSH,Consolidated Holdings,London,UK,
+18,DRACD,Drachenblut Delikatessen,Aachen,Germany,
+19,DUMON,Du monde entier,Nantes,France,
+20,EASTC,Eastern Connection,London,UK,
+21,ERNSH,Ernst Handel,Graz,Austria,
+22,FAMIA,Familia Arquibaldo,Sao Paulo,Brazil,SP
+23,FISSA,FISSA Fabrica Inter. Salchichas S.A.,Madrid,Spain,
+24,FOLIG,Folies gourmandes,Lille,France,
+25,FOLKO,Folk och fä HB,Bräcke,Sweden,
+26,FRANK,Frankenversand,München,Germany,
+27,FRANR,France restauration,Nantes,France,
+28,FRANS,Franchi S.p.A.,Torino,Italy,
+29,FURIB,Furia Bacalhau e Frutos do Mar,Lisboa,Portugal,
+30,GALED,Galería del gastrónomo,Barcelona,Spain,
+31,GODOS,Godos Cocina Típica,Sevilla,Spain,
+32,GOURL,Gourmet Lanchonetes,Campinas,Brazil,SP
+33,GREAL,Great Lakes Food Market,Eugene,USA,OR
+34,GROSR,GROSELLA-Restaurante,Caracas,Venezuela,DF
+35,HANAR,Hanari Carnes,Rio de Janeiro,Brazil,RJ
+36,HILAA,HILARION-Abastos,San Cristóbal,Venezuela,Táchira
+37,HUNGC,Hungry Coyote Import Store,Elgin,USA,OR
+38,HUNGO,Hungry Owl All-Night Grocers,Cork,Ireland,Co. Cork
+39,ISLAT,Island Trading,Cowes,UK,Isle of Wight
+40,KOENE,Königlich Essen,Brandenburg,Germany,
+41,LACOR,La corne d'abondance,Versailles,France,
+42,LAMAI,La maison d'Asie,Toulouse,France,
+43,LAUGB,Laughing Bacchus Wine Cellars,Vancouver,Canada,BC
+44,LAZYK,Lazy K Kountry Store,Walla Walla,USA,WA
+45,LEHMS,Lehmanns Marktstand,Frankfurt a.M.,Germany,
+46,LETSS,Let's Stop N Shop,San Francisco,USA,CA
+47,LILAS,LILA-Supermercado,Barquisimeto,Venezuela,Lara
+48,LINOD,LINO-Delicateses,I. de Margarita,Venezuela,Nueva Esparta
+49,LONEP,Lonesome Pine Restaurant,Portland,USA,OR
+50,MAGAA,Magazzini Alimentari Riuniti,Bergamo,Italy,
+51,MAISD,Maison Dewey,Bruxelles,Belgium,
+52,MEREP,Mère Paillarde,Montréal,Canada,Québec
+53,MORGK,Morgenstern Gesundkost,Leipzig,Germany,
+54,NORTS,North/South,London,UK,
+55,OCEAN,Océano Atlántico Ltda.,Buenos Aires,Argentina,
+56,OLDWO,Old World Delicatessen,Anchorage,USA,AK
+57,OTTIK,Ottilies Käseladen,Köln,Germany,
+58,PARIS,Paris spécialités,Paris,France,
+59,PERIC,Pericles Comidas clásicas,México D.F.,Mexico,
+60,PICCO,Piccolo und mehr,Salzburg,Austria,
+61,PRINI,Princesa Isabel Vinhos,Lisboa,Portugal,
+62,QUEDE,Que Delícia,Rio de Janeiro,Brazil,RJ
+63,QUEEN,Queen Cozinha,Sao Paulo,Brazil,SP
+64,QUICK,QUICK-Stop,Cunewalde,Germany,
+65,RANCH,Rancho grande,Buenos Aires,Argentina,
+66,RATTC,Rattlesnake Canyon Grocery,Albuquerque,USA,NM
+67,REGGC,Reggiani Caseifici,Reggio Emilia,Italy,
+68,RICAR,Ricardo Adocicados,Rio de Janeiro,Brazil,RJ
+69,RICSU,Richter Supermarkt,Genève,Switzerland,
+70,ROMEY,Romero y tomillo,Madrid,Spain,
+71,SANTG,Santé Gourmet,Stavern,Norway,
+72,SAVEA,Save-a-lot Markets,Boise,USA,ID
+73,SEVES,Seven Seas Imports,London,UK,
+74,SIMOB,Simons bistro,Kobenhavn,Denmark,
+75,SPECD,Spécialités du monde,Paris,France,
+76,SPLIR,Split Rail Beer & Ale,Lander,USA,WY
+77,SUPRD,Suprêmes délices,Charleroi,Belgium,
+78,THEBI,The Big Cheese,Portland,USA,OR
+79,THECR,The Cracker Box,Butte,USA,MT
+80,TOMSP,Toms Spezialitäten,Münster,Germany,
+81,TORTU,Tortuga Restaurante,México D.F.,Mexico,
+82,TRADH,Tradição Hipermercados,Sao Paulo,Brazil,SP
+83,TRAIH,Trail's Head Gourmet Provisioners,Kirkland,USA,WA
+84,VAFFE,Vaffeljernet,Århus,Denmark,
+85,VICTE,Victuailles en stock,Lyon,France,
+86,VINET,Vins et alcools Chevalier,Reims,France,
+87,WANDK,Die Wandernde Kuh,Stuttgart,Germany,
+88,WARTH,Wartian Herkku,Oulu,Finland,
+89,WELLI,Wellington Importadora,Resende,Brazil,SP
+90,WHITC,White Clover Markets,Seattle,USA,WA
+91,WILMK,Wilman Kala,Helsinki,Finland,
+92,WOLZA,Wolski  Zajazd,Warszawa,Poland,

@@ -1,0 +1,12 @@
+pandas
+numpy
+sqlalchemy
+pyodbc
+matplotlib
+plotly
+geopandas
+jupyter
+seaborn
+openpyxl
+access-parser
+# access-parser # Optional: Sometimes needed if we don't have MS Access drivers installed
