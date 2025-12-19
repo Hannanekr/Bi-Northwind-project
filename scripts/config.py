@@ -1,7 +1,7 @@
 import os
 
 # --- Database Settings ---
-SERVER_NAME = r'.\SQLEXPRESS'  # Verify this is your SQL Server name
+SERVER_NAME = r'.\SQLEXPRESS' 
 DATABASE_NAME = 'Northwind'
 DRIVER = 'ODBC Driver 17 for SQL Server'
 TRUSTED_CONNECTION = 'yes'
